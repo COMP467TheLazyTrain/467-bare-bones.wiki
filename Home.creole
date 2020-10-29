@@ -1,0 +1,11 @@
+Welcome to the 467-bare-bones wiki!
+
+==== Assignments ====
+**Reminder**:  Every digital file handed needs to have course number followed by first and last initial, followed by title. Make sure you have standard format such as text, rtf, pdf, or the format of the application. Example: Paul Monty file of worksheet 1 is labeled as: PM467worksheet1.txt.
+
+| Architectural Guidelines and Coding/naming conventions | Oct 10th | [[https://docs.google.com/document/d/1WykR1P6O3n6OwlufqFaAaJRiFsFxi_fuYv0fI8bUDvM/edit?usp=sharing|External Link]] |
+| Stage 1 | TBD | [[https://docs.google.com/document/d/1XiBYipbY5rsFyMxrrbd2VAYPWfJYxwFiUdx6tejSMzA/edit|External Link]]|
+| Stage 2 | TBD | [[https://docs.google.com/document/d/1CyPmyzdf_OKUnbnwSVJPLzD_tdWlRQpQTS0IEB8sbmw/edit|External Link]]|
+| Stage 3 | TBD | [[https://docs.google.com/document/d/1SPLK_ytOg8q_FBdhzNLcGLd5oKIXay0-QQYR3bHsaP4/edit|External Link]]|
+| Stage 4 | TBD | [[https://docs.google.com/document/d/1OjjIzBCio2HN48lBqV8smzWmV9ZGrf48Z62jVJ0Hlic/edit|External Link]]|
+
